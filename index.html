@@ -1,12 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NOOR AHMED — Luxury Digital Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Familjen+Grotesk:wght@700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Familjen+Grotesk:wght@700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
   <!-- Splash Screen / Pre-loader -->
@@ -40,7 +44,7 @@
         <div class="hero-grid"></div>
         <div class="hero-particles" id="hero-particles"></div>
       </div>
-      
+
       <div class="hero-glow"></div>
       <div class="hero-orb orb-1 layer" data-depth="0.2"></div>
       <div class="hero-orb orb-2 layer" data-depth="0.4"></div>
@@ -60,7 +64,8 @@
           </div>
         </h1>
         <div class="hero-desc-wrap">
-          <p class="hero-desc reveal-stagger">Crafting elite visual experiences across graphic design, motion, and digital interfaces. Step into the dark room.</p>
+          <p class="hero-desc reveal-stagger">Crafting elite visual experiences across graphic design, motion, and
+            digital interfaces. Step into the dark room.</p>
         </div>
       </div>
 
@@ -106,20 +111,26 @@
       <div class="about-sticky-wrapper">
         <div class="about-container">
           <div class="about-visual reveal">
-            <img src="assets/Gemini_Generated_Image_ak06omak06omak06.png" alt="Noor Ahmed" class="about-portrait">
+            <img src="assets/my image.jpg" alt="Noor Ahmed" class="about-portrait">
             <div class="portrait-glow"></div>
           </div>
           <div class="about-content">
-            <div class="sec-label">00 / The Vision</div>
+            <div class="sec-label">The Vision</div>
             <p class="about-text" id="about-scroll-text">
-              <span class="word">I</span> <span class="word">am</span> <span class="word">Noor</span> <span class="word">Ahmed,</span> 
-              <span class="word">a</span> <span class="word">creative</span> <span class="word">visionary</span> 
-              <span class="word">driven</span> <span class="word">by</span> <span class="word">the</span> <span class="word">pursuit</span> <span class="word">of</span> 
-              <span class="word">perfection</span> <span class="word">in</span> <span class="word">every</span> <span class="word">pixel.</span> 
-              <span class="word">My</span> <span class="word">work</span> <span class="word">blends</span> <span class="word">emotion,</span> 
-              <span class="word">artistry,</span> <span class="word">and</span> <span class="word">technology</span> 
-              <span class="word">to</span> <span class="word">create</span> <span class="word">digital</span> <span class="word">experiences</span> 
-              <span class="word">that</span> <span class="word">leave</span> <span class="word">a</span> <span class="word">lasting</span> <span class="word">mark.</span>
+              <span class="word">I</span> <span class="word">am</span> <span class="word">Noor</span> <span
+                class="word">Ahmed,</span>
+              <span class="word">a</span> <span class="word">creative</span> <span class="word">visionary</span>
+              <span class="word">driven</span> <span class="word">by</span> <span class="word">the</span> <span
+                class="word">pursuit</span> <span class="word">of</span>
+              <span class="word">perfection</span> <span class="word">in</span> <span class="word">every</span> <span
+                class="word">pixel.</span>
+              <span class="word">My</span> <span class="word">work</span> <span class="word">blends</span> <span
+                class="word">emotion,</span>
+              <span class="word">artistry,</span> <span class="word">and</span> <span class="word">technology</span>
+              <span class="word">to</span> <span class="word">create</span> <span class="word">digital</span> <span
+                class="word">experiences</span>
+              <span class="word">that</span> <span class="word">leave</span> <span class="word">a</span> <span
+                class="word">lasting</span> <span class="word">mark.</span>
             </p>
           </div>
         </div>
@@ -130,22 +141,14 @@
     <section class="section" id="posters">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">01 / Archives</div>
+          <div class="sec-label">Archives</div>
           <h2 class="sec-title">Poster Design</h2>
-        </div>
-        <div class="carousel-controls">
-          <button class="c-btn" onclick="slideCarousel('c-posters', -1)">‹</button>
-          <button class="c-btn" onclick="slideCarousel('c-posters', 1)">›</button>
         </div>
       </div>
       <div class="carousel-wrap reveal">
-        <div class="carousel-track" id="c-posters">
-          <script>
-            for(let i=1; i<=41; i++) {
-              document.write(`<div class="c-item poster"><img src="assets/poster ${i}.jpg" alt="Poster ${i}"></div>`);
-            }
-          </script>
-        </div>
+        <button class="c-btn c-prev" onclick="slideCarousel('c-posters', -1)">‹</button>
+        <div class="carousel-track" id="c-posters"></div>
+        <button class="c-btn c-next" onclick="slideCarousel('c-posters', 1)">›</button>
       </div>
     </section>
 
@@ -153,23 +156,14 @@
     <section class="section" id="banners">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">02 / Digital Advertising</div>
+          <div class="sec-label">Digital Advertising</div>
           <h2 class="sec-title">Banner Design</h2>
-        </div>
-        <div class="carousel-controls">
-          <button class="c-btn" onclick="slideCarousel('c-banners', -1)">‹</button>
-          <button class="c-btn" onclick="slideCarousel('c-banners', 1)">›</button>
         </div>
       </div>
       <div class="carousel-wrap reveal">
-        <div class="carousel-track" id="c-banners">
-          <script>
-            for(let i=1; i<=15; i++) {
-              let ext = (i===2) ? 'png' : 'jpg';
-              document.write(`<div class="c-item wide"><img src="assets/banner ${i}.${ext}" alt="Banner ${i}"></div>`);
-            }
-          </script>
-        </div>
+        <button class="c-btn c-prev" onclick="slideCarousel('c-banners', -1)">‹</button>
+        <div class="carousel-track" id="c-banners"></div>
+        <button class="c-btn c-next" onclick="slideCarousel('c-banners', 1)">›</button>
       </div>
     </section>
 
@@ -177,22 +171,14 @@
     <section class="section" id="logos">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">02 / Identity Systems</div>
+          <div class="sec-label">Identity Systems</div>
           <h2 class="sec-title">Brand Logos</h2>
-        </div>
-        <div class="carousel-controls">
-          <button class="c-btn" onclick="slideCarousel('c-logos', -1)">‹</button>
-          <button class="c-btn" onclick="slideCarousel('c-logos', 1)">›</button>
         </div>
       </div>
       <div class="carousel-wrap reveal">
-        <div class="carousel-track" id="c-logos">
-          <script>
-            for(let i=1; i<=8; i++) {
-              document.write(`<div class="c-item square"><img src="assets/logo ${i}.png" alt="Logo ${i}" style="object-fit:contain; padding:20px;"></div>`);
-            }
-          </script>
-        </div>
+        <button class="c-btn c-prev" onclick="slideCarousel('c-logos', -1)">‹</button>
+        <div class="carousel-track" id="c-logos"></div>
+        <button class="c-btn c-next" onclick="slideCarousel('c-logos', 1)">›</button>
       </div>
     </section>
 
@@ -200,22 +186,14 @@
     <section class="section" id="video">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">03 / Motion Picture</div>
+          <div class="sec-label">Motion Picture</div>
           <h2 class="sec-title">Video Editing</h2>
-        </div>
-        <div class="carousel-controls">
-          <button class="c-btn" onclick="slideCarousel('c-video', -1)">‹</button>
-          <button class="c-btn" onclick="slideCarousel('c-video', 1)">›</button>
         </div>
       </div>
       <div class="carousel-wrap reveal">
-        <div class="carousel-track" id="c-video">
-          <script>
-            for(let i=1; i<=8; i++) {
-              document.write(`<div class="c-item wide"><video src="assets/video${i}.mp4" autoplay loop muted playsinline></video></div>`);
-            }
-          </script>
-        </div>
+        <button class="c-btn c-prev" onclick="slideCarousel('c-video', -1)">‹</button>
+        <div class="carousel-track" id="c-video"></div>
+        <button class="c-btn c-next" onclick="slideCarousel('c-video', 1)">›</button>
       </div>
     </section>
 
@@ -223,24 +201,14 @@
     <section class="section" id="lottie">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">04 / Micro-Interactions</div>
+          <div class="sec-label">Micro-Interactions</div>
           <h2 class="sec-title">Lottie Animation</h2>
-        </div>
-        <div class="carousel-controls">
-          <button class="c-btn" onclick="slideCarousel('c-lottie', -1)">‹</button>
-          <button class="c-btn" onclick="slideCarousel('c-lottie', 1)">›</button>
         </div>
       </div>
       <div class="carousel-wrap reveal">
-        <div class="carousel-track" id="c-lottie">
-          <script>
-            for(let i=1; i<=13; i++) {
-              document.write(`<div class="c-item square"><img src="assets/lottie${i}.gif" alt="Lottie ${i}" style="object-fit:contain"></div>`);
-            }
-          </script>
-          <!-- Custom Extra Gif -->
-          <div class="c-item square"><img src="assets/penny welcome  1.gif" alt="Lottie Penny" style="object-fit:contain"></div>
-        </div>
+        <button class="c-btn c-prev" onclick="slideCarousel('c-lottie', -1)">‹</button>
+        <div class="carousel-track" id="c-lottie"></div>
+        <button class="c-btn c-next" onclick="slideCarousel('c-lottie', 1)">›</button>
       </div>
     </section>
 
@@ -248,24 +216,14 @@
     <section class="section" id="stationery">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">05 / Corporate Identity</div>
+          <div class="sec-label">Corporate Identity</div>
           <h2 class="sec-title">Stationery Design</h2>
-        </div>
-        <div class="carousel-controls">
-          <button class="c-btn" onclick="slideCarousel('c-inv', -1)">‹</button>
-          <button class="c-btn" onclick="slideCarousel('c-inv', 1)">›</button>
         </div>
       </div>
       <div class="carousel-wrap reveal">
-        <div class="carousel-track" id="c-inv">
-          <script>
-            for(let i=1; i<=8; i++) {
-              let ext = (i===1) ? 'jpg' : 'png';
-              document.write(`<div class="c-item poster"><img src="assets/invoice ${i}.${ext}" alt="Stationery ${i}" style="object-fit:contain"></div>`);
-            }
-          </script>
-          <div class="c-item poster"><img src="assets/Proforma.png" alt="Proforma" style="object-fit:contain"></div>
-        </div>
+        <button class="c-btn c-prev" onclick="slideCarousel('c-inv', -1)">‹</button>
+        <div class="carousel-track" id="c-inv"></div>
+        <button class="c-btn c-next" onclick="slideCarousel('c-inv', 1)">›</button>
       </div>
     </section>
 
@@ -273,22 +231,14 @@
     <section class="section" id="packaging">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">06 / Product Identity</div>
+          <div class="sec-label">Product Identity</div>
           <h2 class="sec-title">Packaging Design</h2>
-        </div>
-        <div class="carousel-controls">
-          <button class="c-btn" onclick="slideCarousel('c-pkg', -1)">‹</button>
-          <button class="c-btn" onclick="slideCarousel('c-pkg', 1)">›</button>
         </div>
       </div>
       <div class="carousel-wrap reveal">
-        <div class="carousel-track" id="c-pkg">
-          <script>
-            for(let i=1; i<=4; i++) {
-              document.write(`<div class="c-item poster"><img src="assets/packaging-${i}.png" alt="Packaging ${i}" style="object-fit:contain"></div>`);
-            }
-          </script>
-        </div>
+        <button class="c-btn c-prev" onclick="slideCarousel('c-pkg', -1)">‹</button>
+        <div class="carousel-track" id="c-pkg"></div>
+        <button class="c-btn c-next" onclick="slideCarousel('c-pkg', 1)">›</button>
       </div>
     </section>
 
@@ -296,7 +246,7 @@
     <section class="section" id="apps">
       <div class="sec-head reveal">
         <div>
-          <div class="sec-label">07 / iOS & Android Interfaces</div>
+          <div class="sec-label">iOS & Android Interfaces</div>
           <h2 class="sec-title">Mobile Apps</h2>
         </div>
       </div>
@@ -304,33 +254,17 @@
       <!-- App Row 1 (CarGet) -->
       <div class="carousel-wrap reveal" style="margin-bottom: 4vh;">
         <div style="padding: 0 5vw 10px; color: var(--text-muted); font-weight: 600;">CARGET APP SCENES</div>
-        <div class="carousel-track" id="c-apps-carget">
-          <script>
-            [1,2,3,4,5,6].forEach(n => {
-              document.write(`<div class="c-item mobile"><img src="assets/${n}.png" alt="App"></div>`);
-            });
-          </script>
-        </div>
-        <div class="carousel-controls" style="position:absolute; right:5vw; top:-10px;">
-          <button class="c-btn" onclick="slideCarousel('c-apps-carget', -1)">‹</button>
-          <button class="c-btn" onclick="slideCarousel('c-apps-carget', 1)">›</button>
-        </div>
+        <button class="c-btn c-prev" onclick="slideCarousel('c-apps-carget', -1)">‹</button>
+        <div class="carousel-track" id="c-apps-carget"></div>
+        <button class="c-btn c-next" onclick="slideCarousel('c-apps-carget', 1)">›</button>
       </div>
 
       <!-- App Row 2 (Otoz AI) -->
       <div class="carousel-wrap reveal">
         <div style="padding: 0 5vw 10px; color: var(--text-muted); font-weight: 600;">OTOZ AI SCENES</div>
-        <div class="carousel-track" id="c-apps-otoz">
-          <script>
-            [7,8,11,22,33,44,55,66].forEach(n => {
-              document.write(`<div class="c-item mobile"><img src="assets/${n}.png" alt="App"></div>`);
-            });
-          </script>
-        </div>
-        <div class="carousel-controls" style="position:absolute; right:5vw; top:-10px;">
-          <button class="c-btn" onclick="slideCarousel('c-apps-otoz', -1)">‹</button>
-          <button class="c-btn" onclick="slideCarousel('c-apps-otoz', 1)">›</button>
-        </div>
+        <button class="c-btn c-prev" onclick="slideCarousel('c-apps-otoz', -1)">‹</button>
+        <div class="carousel-track" id="c-apps-otoz"></div>
+        <button class="c-btn c-next" onclick="slideCarousel('c-apps-otoz', 1)">›</button>
       </div>
     </section>
 
@@ -343,7 +277,7 @@
     <h2 class="footer-title">
       <span id="typewriter-text"></span><span class="cursor-blink">|</span>
     </h2>
-    
+
     <div class="footer-form-container reveal">
       <form class="contact-form" action="#" method="POST">
         <div class="form-row">
@@ -378,27 +312,7 @@
   </div>
 
   <script src="js/main.js"></script>
-  <!-- Re-trigger lightbox binding for newly JS written components -->
-  <script>
-    setTimeout(() => {
-      document.querySelectorAll('.c-item img, .c-item video').forEach(media => {
-        media.style.cursor = 'zoom-in';
-        media.addEventListener('click', () => {
-          const lb = document.getElementById('lightbox');
-          const lbContent = document.getElementById('lb-content');
-          if(!lb || !lbContent) return;
-          lbContent.innerHTML = '';
-          const clone = media.cloneNode(true);
-          clone.style.cursor = 'default';
-          if(clone.tagName === 'VIDEO') {
-              clone.controls = true;
-              clone.muted = false;
-          }
-          lbContent.appendChild(clone);
-          lb.classList.add('active');
-        });
-      });
-    }, 500);
-  </script>
+  <!-- Galleries generated via main.js -->
 </body>
+
 </html>

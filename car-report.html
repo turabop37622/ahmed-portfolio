@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Inspection Report</title>
+    <link rel="stylesheet" href="css/car-report.css">
+</head>
+<body>
+
+<div class="report-container">
+    
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">CarInspect Logo</div>
+        <div class="header-info">Car Inspection Report</div>
+    </div>
+
+    <!-- Overview Section -->
+    <div class="overview">
+        <div class="car-image">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Car Exterior">
+        </div>
+        <div class="score-card">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=CarReport" alt="QR Code" class="qr-code">
+            <div class="score-circle-container">
+                <div class="score-circle">
+                    <span class="score-number">6.1</span>
+                    <span class="score-label">/ 10</span>
+                </div>
+            </div>
+            <div class="score-footer-text">This vehicle has passed the basic safety inspection.</div>
+        </div>
+    </div>
+
+    <!-- Status Timeline -->
+    <div class="status-timeline">
+        <div class="status-item red">
+            <div class="status-icon">!</div>
+            <div class="status-label">Engine</div>
+        </div>
+        <div class="status-item blue">
+            <div class="status-icon">i</div>
+            <div class="status-label">Transmission</div>
+        </div>
+        <div class="status-item orange">
+            <div class="status-icon">?</div>
+            <div class="status-label">Suspension</div>
+        </div>
+        <div class="status-item green">
+            <div class="status-icon">✓</div>
+            <div class="status-label">Brakes</div>
+        </div>
+        <div class="status-item green">
+            <div class="status-icon">✓</div>
+            <div class="status-label">Tires</div>
+        </div>
+        <div class="status-item green">
+            <div class="status-icon">✓</div>
+            <div class="status-label">Interior</div>
+        </div>
+        <div class="status-item blue">
+            <div class="status-icon">i</div>
+            <div class="status-label">Exterior</div>
+        </div>
+        <div class="status-item red">
+            <div class="status-icon">!</div>
+            <div class="status-label">Electronics</div>
+        </div>
+    </div>
+
+    <!-- Info Grid -->
+    <div class="info-grid">
+        <div class="info-item">
+            <span class="label">Make</span>
+            <span class="value">BMW</span>
+        </div>
+        <div class="info-item">
+            <span class="label">Model</span>
+            <span class="value">M4 Competition</span>
+        </div>
+        <div class="info-item">
+            <span class="label">Year</span>
+            <span class="value">2023</span>
+        </div>
+        <div class="info-item">
+            <span class="label">Mileage</span>
+            <span class="value">12,500 km</span>
+        </div>
+        <div class="info-item">
+            <span class="label">Engine</span>
+            <span class="value">3.0L Twin-Turbo Inline-6</span>
+        </div>
+        <div class="info-item">
+            <span class="label">Transmission</span>
+            <span class="value">8-Speed Automatic</span>
+        </div>
+        <div class="info-item">
+            <span class="label">Drive Type</span>
+            <span class="value">AWD (xDrive)</span>
+        </div>
+        <div class="info-item">
+            <span class="label">Color</span>
+            <span class="value">Portimao Blue</span>
+        </div>
+    </div>
+
+    <!-- Warning Banner -->
+    <div class="warning-banner">
+        <strong>Important Note:</strong> This report is a visual inspection only and does not guarantee the long-term reliability of the vehicle components. Please review all sections carefully.
+    </div>
+
+    <!-- Diagram Section -->
+    <div class="diagram-section">
+        <div class="diagram-title">Exterior & Structure Inspection</div>
+        <div class="diagram-container">
+            <!-- Placeholder for actual car top-down outline SVG or Image -->
+            <div class="diagram-placeholder">
+                [ Car Top-Down Diagram Area ]<br>
+                (Highlights for scratches, dents, repaints would be placed over this outline)
+            </div>
+        </div>
+    </div>
+
+    <!-- Tables Section -->
+    
+    <!-- Table 1 -->
+    <div class="report-section">
+        <div class="section-header">
+            <span>Exterior Condition</span>
+            <span>2 Issues Found</span>
+        </div>
+        <table class="data-table">
+            <tr>
+                <th>Front Bumper</th>
+                <td><span class="status-dot green"></span> Good Condition</td>
+                <th>Rear Bumper</th>
+                <td><span class="status-dot gray"></span> Minor Scratches</td>
+            </tr>
+            <tr>
+                <th>Hood</th>
+                <td><span class="status-dot green"></span> Factory Paint</td>
+                <th>Trunk Door</th>
+                <td><span class="status-dot green"></span> Factory Paint</td>
+            </tr>
+            <tr class="bg-danger">
+                <th>Left Front Fender</th>
+                <td>Repainted</td>
+                <th>Right Front Fender</th>
+                <td>Repainted</td>
+            </tr>
+            <tr>
+                <th>Left Front Door</th>
+                <td><span class="status-dot green"></span> Original</td>
+                <th>Right Front Door</th>
+                <td><span class="status-dot green"></span> Original</td>
+            </tr>
+            <tr>
+                <th>Left Rear Door</th>
+                <td><span class="status-dot green"></span> Original</td>
+                <th>Right Rear Door</th>
+                <td><span class="status-dot green"></span> Original</td>
+            </tr>
+            <tr>
+                <th>Left Quarter Panel</th>
+                <td><span class="status-dot gray"></span> Dent (Small)</td>
+                <th>Right Quarter Panel</th>
+                <td><span class="status-dot green"></span> Original</td>
+            </tr>
+            <tr>
+                <th>Roof</th>
+                <td><span class="status-dot green"></span> No Damage</td>
+                <th>Glass/Windshield</th>
+                <td><span class="status-dot green"></span> No Cracks</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Table 2 -->
+    <div class="report-section">
+        <div class="section-header">
+            <span>Engine & Mechanics</span>
+            <span>Passed</span>
+        </div>
+        <table class="data-table">
+            <tr>
+                <th>Engine Oil Leak</th>
+                <td>No</td>
+                <th>Transmission Leak</th>
+                <td>No</td>
+            </tr>
+            <tr>
+                <th>Coolant Level</th>
+                <td>Normal</td>
+                <th>Brake Fluid Level</th>
+                <td>Normal</td>
+            </tr>
+            <tr>
+                <th>Battery Health</th>
+                <td>85% (Good)</td>
+                <th>Alternator Voltage</th>
+                <td>14.2V</td>
+            </tr>
+            <tr>
+                <th>Engine Mounts</th>
+                <td><span class="status-dot green"></span> Intact</td>
+                <th>Transmission Mounts</th>
+                <td><span class="status-dot green"></span> Intact</td>
+            </tr>
+            <tr class="bg-success">
+                <th>Diagnostic OBD2 Scan</th>
+                <td colspan="3" class="full-width">No Error Codes (DTCs) Detected</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Table 3 -->
+    <div class="report-section">
+        <div class="section-header">
+            <span>Interior Features</span>
+            <span>1 Issue Found</span>
+        </div>
+        <table class="data-table">
+            <tr>
+                <th>Dashboard</th>
+                <td><span class="status-dot green"></span> Clean</td>
+                <th>Steering Wheel</th>
+                <td><span class="status-dot green"></span> Slight Wear</td>
+            </tr>
+            <tr>
+                <th>AC / Heating</th>
+                <td>Working Perfectly</td>
+                <th>Infotainment Screen</th>
+                <td>Working</td>
+            </tr>
+            <tr>
+                <th>Driver Seat</th>
+                <td><span class="status-dot gray"></span> Creases on leather</td>
+                <th>Passenger Seat</th>
+                <td><span class="status-dot green"></span> Like New</td>
+            </tr>
+            <tr>
+                <th>Rear Seats</th>
+                <td><span class="status-dot green"></span> Like New</td>
+                <th>Headliner</th>
+                <td><span class="status-dot green"></span> Clean</td>
+            </tr>
+            <tr class="bg-danger">
+                <th>Power Windows</th>
+                <td colspan="3" class="full-width">Rear Left Window Switch Not Responding</td>
+            </tr>
+        </table>
+    </div>
+    
+    <!-- Table 4 -->
+    <div class="report-section">
+        <div class="section-header">
+            <span>Tires & Brakes</span>
+            <span>Requires Attention Soon</span>
+        </div>
+        <table class="data-table">
+            <tr>
+                <th>Front Left Tire</th>
+                <td>5mm Tread</td>
+                <th>Front Right Tire</th>
+                <td>5mm Tread</td>
+            </tr>
+            <tr>
+                <th>Rear Left Tire</th>
+                <td>3mm Tread</td>
+                <th>Rear Right Tire</th>
+                <td>3mm Tread</td>
+            </tr>
+            <tr>
+                <th>Front Brakes (Pads)</th>
+                <td>60% Remaining</td>
+                <th>Rear Brakes (Pads)</th>
+                <td>30% Remaining</td>
+            </tr>
+            <tr class="bg-danger">
+                <th>Alignment</th>
+                <td colspan="3" class="full-width">Pulling slightly to the right during test drive</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Gallery Section -->
+    <div class="gallery-section">
+        <div class="section-header" style="margin-bottom: 15px;">
+            <span>Inspection Photos</span>
+            <span>6 Images</span>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Car Front Left">
+                <div class="gallery-caption">Front Left View</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1556800572-1b8aeef2c54f?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Car Rear Right">
+                <div class="gallery-caption">Rear Right View</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Engine Bay">
+                <div class="gallery-caption">Engine Bay</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Interior">
+                <div class="gallery-caption">Interior Dashboard</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1616788494707-ec28f08d05a1?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Odometer">
+                <div class="gallery-caption">Odometer Reading</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1590403332454-e0d5c07b63f5?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Wheel">
+                <div class="gallery-caption">Wheel & Tire Condition</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        © 2026 CarInspect Reports. All rights reserved. The information contained in this report is based on a visual inspection of the vehicle at the time of assessment. It is not a warranty or guarantee of the vehicle's future performance or condition. Buyers are advised to conduct their own due diligence.
+    </div>
+
+</div>
+
+</body>
+</html>
